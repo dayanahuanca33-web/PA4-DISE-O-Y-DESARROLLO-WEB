@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>H&M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="imagenes/H&M-Logo.svg" type="image/png">
+</head>
+
+<body>
+
+  <!-- GRID -->
+  <div class="grid-container">
+
+    <!-- HEADER: Banner y título animado -->
+    <header class="site-header">
+      <div id="banner" class="banner">
+        <img src="imagenes/banner_1.jpg" alt="banner 1" class="banner-img visible">
+        <img src="imagenes/banner_2.png" alt="banner 2" class="banner-img">
+        <img src="imagenes/banner_3.png" alt="banner 3" class="banner-img">
+      </div>
+
+      <!-- Título animado -->
+      <div class="titulo-wrap">
+        <h1 id="tituloAnimado">Descubre el estilo H&M con nosotros</h1>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-area">
+
+      <section class="contenido-grid">
+
+        <!-- COLUMNA 1 -->
+        <article class="card">
+          <h2>Colecciones</h2>
+          <p>Explora colecciones inspiradas en la ciudad: clásico y contemporáneo, perfectas para tu día a día.</p>
+          <img src="imagenes/colecciones.png" alt="destinos" class="card-img">
+        </article>
+
+        <!-- COLUMNA 2 -->
+        <article class="card">
+          <h2>Experiencias</h2>
+          <p>Vive la moda sostenible y las tendencias globales con piezas pensadas para jóvenes como tú.</p>
+          <img src="imagenes/experiencias.png" alt="experiencias" class="card-img">
+        </article>
+
+        <!-- COLUMNA 3 -->
+        <aside class="card card-form">
+          <h2>Regístrate</h2>
+          <form id="formRegistro" action="#" novalidate>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Nombre" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Correo@ejemplo.com" required>
+
+            <button type="submit" class="btn">Registrarse</button>
+          </form>
+        </aside>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <p>©2025 H&M - Marca de moda</p>
+        <p>Dirección: Ctra. Central #111, Santa Anita 15008</p>
+      </div>
+
+      <hr class="footer-sep">
+
+      <div class="footer-bottom">
+        <div class="social-icons">
+
+          <!-- FACEBOOK -->
+          <a href="https://www.facebook.com/hmperu/?locale=es_LA" target="_blank" class="icon-link" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <!-- INSTAGRAM -->
+          <a href="https://www.instagram.com/hm/" target="_blank" class="icon-link" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <!-- X / TWITTER -->
+          <a href="https://x.com/hmperu?lang=es" target="_blank" class="icon-link" aria-label="Twitter">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<!-- jQUERY -->
+<script src="https://code.jquery.com/jquery-3.7.1.js"
+integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+crossorigin="anonymous"></script>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

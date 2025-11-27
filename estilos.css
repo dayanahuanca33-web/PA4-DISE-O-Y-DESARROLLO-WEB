@@ -1,0 +1,206 @@
+*{
+  box-sizing: border-box;
+  margin:0;
+  padding:0;
+}
+html, body{ height:100%; }
+
+/* Fondo principal con degradado */
+body{
+  font-family: "Poppins", sans-serif;
+  color:#ffffff;
+  background: linear-gradient(90deg, #9b0e0e 0%, #fd4c4c 50%, #ff4747 100%);
+  background-size: cover;
+  background-repeat: no-repeat;
+  line-height:1.4;
+}
+
+/* Estructura general de la página */
+.grid-container{
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+}
+
+/* Zona del header */
+.site-header{
+  grid-area: header;
+}
+
+/* Área del banner */
+.banner{
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+}
+
+/* Imagen del banner */
+.banner-img{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+/* Contenedor del título */
+.titulo-wrap{
+  display:flex;
+  justify-content:center;
+  padding: 16px;
+  background: transparent;
+  margin-top: 8px;
+}
+
+/* Animación del título */
+#tituloAnimado{
+  font-size: 28px;
+  text-align:center;
+  padding: 8px 16px;
+  border-radius: 6px;
+  animation: ligeroZoom 2.5s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+@keyframes ligeroZoom{
+  0%{ transform: scale(1); }
+  100%{ transform: scale(1.06); }
+}
+
+/* Contenido principal */
+.main-area{
+  grid-area: main;
+  padding: 28px 20px;
+}
+
+.contenido-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Tarjetas del contenido */
+.card{
+  background:#fff;
+  border-radius:10px;
+  padding:18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  min-height:240px;
+  display:flex;
+  flex-direction:column;
+}
+
+.card h2{
+  margin-bottom:8px;
+  color:#1a1a1a;
+  font-size:18px;
+}
+
+.card p{
+  font-size:14px;
+  color:#333;
+  flex:1;
+}
+
+.card-img{
+  width:100%;
+  height:140px;
+  object-fit:cover;
+  border-radius:8px;
+  margin-top:12px;
+}
+
+/* Estilos del formulario */
+.card-form label{
+  display:block;
+  margin-top:10px;
+  font-size:14px;
+}
+
+.card-form input{
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.btn{
+  margin-top:12px;
+  display:block;
+  width:100%;
+  padding:10px;
+  background:#e60023;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.btn:hover{
+  filter:brightness(0.95);
+}
+
+/* Pie de página */
+.site-footer{
+  grid-area: footer;
+  background:#222;
+  color:#fff;
+  padding:18px 20px;
+  text-align:center;
+}
+
+.footer-top p{
+  margin:4px 0;
+  font-size:14px;
+}
+
+.footer-sep{
+  width:90%;
+  max-width:700px;
+  border:none;
+  height:1px;
+  background:rgba(255,255,255,0.12);
+  margin:12px auto;
+}
+
+.footer-bottom .social-icons{
+  display:flex;
+  justify-content:center;
+  gap:16px;
+}
+
+/* Estilo de los iconos de redes */
+.icon-link i{
+  font-size: 26px;
+  color: #ffffff;
+  transition: 0.3s ease;
+}
+
+.icon-link:hover i{
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+/* Ajustes para la pantalla */
+@media (max-width:880px){
+  .contenido-grid{
+    grid-template-columns:1fr;
+  }
+  .banner{
+    height:220px;
+  }
+  #tituloAnimado{
+    font-size:20px;
+    padding:8px;
+  }
+}
